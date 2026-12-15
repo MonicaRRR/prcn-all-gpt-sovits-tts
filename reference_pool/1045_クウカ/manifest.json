@@ -1,0 +1,42 @@
+{
+  "normal": {
+    "voice_id": "vo_adv_1045003_003",
+    "face": "normal",
+    "duration": 5.48,
+    "wav_path": "normal_vo_adv_1045003_003.wav",
+    "prompt_text": "で、でも、ドSさんにお手伝いを頼むのは諸刃の剣……",
+    "prompt_lang": "ja"
+  },
+  "joy": {
+    "voice_id": "vo_adv_1045012_067",
+    "face": "joy",
+    "duration": 5.78,
+    "wav_path": "joy_vo_adv_1045012_067.wav",
+    "prompt_text": "体を襲う甘い痛みにうっとりするクウカに、ドＳさんはこう言うのですっ……！",
+    "prompt_lang": "ja"
+  },
+  "anger": {
+    "voice_id": "vo_adv_1045012_054",
+    "face": "anger",
+    "duration": 5.41,
+    "wav_path": "anger_vo_adv_1045012_054.wav",
+    "prompt_text": "見ていてください、ドＳさん！クウカの全力を……！",
+    "prompt_lang": "ja"
+  },
+  "sad": {
+    "voice_id": "vo_adv_1045010_040",
+    "face": "sad",
+    "duration": 5.55,
+    "wav_path": "sad_vo_adv_1045010_040.wav",
+    "prompt_text": "いえ、それどころか……それどころか……嫌われて……？",
+    "prompt_lang": "ja"
+  },
+  "surprised": {
+    "voice_id": "vo_adv_1045012_022",
+    "face": "surprised",
+    "duration": 5.9,
+    "wav_path": "surprised_vo_adv_1045012_022.wav",
+    "prompt_text": "はっ！？もしや『今度はもっとサービスしろよ』と！？",
+    "prompt_lang": "ja"
+  }
+}

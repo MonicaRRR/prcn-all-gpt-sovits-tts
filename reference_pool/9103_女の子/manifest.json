@@ -1,0 +1,42 @@
+{
+  "normal": {
+    "voice_id": "vo_adv_1093002_004",
+    "face": "normal",
+    "duration": 5.82,
+    "wav_path": "normal_vo_adv_1093002_004.wav",
+    "prompt_text": "ねぇねぇ、ルゥちゃん。ルゥちゃんも魔法の学校にかよってるんだよね？",
+    "prompt_lang": "ja"
+  },
+  "joy": {
+    "voice_id": "vo_adv_1227002_000",
+    "face": "joy",
+    "duration": 5.2,
+    "wav_path": "joy_vo_adv_1227002_000.wav",
+    "prompt_text": "おにーさん！　こっちこっち！きゃーっ♪　つかまっちゃう～♪",
+    "prompt_lang": "ja"
+  },
+  "anger": {
+    "voice_id": "vo_adv_1229001_030",
+    "face": "anger",
+    "duration": 5.71,
+    "wav_path": "anger_vo_adv_1229001_030.wav",
+    "prompt_text": "仲間はずれなんかじゃないもん！ちょっと退屈なだけって言ってるでしょ！",
+    "prompt_lang": "ja"
+  },
+  "sad": {
+    "voice_id": "vo_adv_1120002_038",
+    "face": "sad",
+    "duration": 5.55,
+    "wav_path": "sad_vo_adv_1120002_038.wav",
+    "prompt_text": "…………ぐすっう、う……すんっ。",
+    "prompt_lang": "ja"
+  },
+  "surprised": {
+    "voice_id": "vo_adv_1079002_027",
+    "face": "surprised",
+    "duration": 5.48,
+    "wav_path": "surprised_vo_adv_1079002_027.wav",
+    "prompt_text": "あれ？　そこの岩の上に落ちてるのって、猫型の貝じゃない？",
+    "prompt_lang": "ja"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "normal": {
+    "voice_id": "vo_adv_1158002_081",
+    "face": "normal",
+    "duration": 6.32,
+    "wav_path": "normal_vo_adv_1158002_081.wav",
+    "prompt_text": "そう、なのですか？リマ様は獣人の方だったのですね。",
+    "prompt_lang": "ja"
+  },
+  "joy": {
+    "voice_id": "vo_adv_1158001_063",
+    "face": "joy",
+    "duration": 5.57,
+    "wav_path": "joy_vo_adv_1158001_063.wav",
+    "prompt_text": "お裁縫だけでなく、お料理やいろいろなことをして息抜きをしているんですよ。",
+    "prompt_lang": "ja"
+  },
+  "anger": {
+    "voice_id": "vo_adv_1158002_046",
+    "face": "anger",
+    "duration": 5.02,
+    "wav_path": "anger_vo_adv_1158002_046.wav",
+    "prompt_text": "後はこのままもう一回、打ち、下ろ、す！",
+    "prompt_lang": "ja"
+  },
+  "sad": {
+    "voice_id": "vo_adv_1242003_022",
+    "face": "sad",
+    "duration": 5.41,
+    "wav_path": "sad_vo_adv_1242003_022.wav",
+    "prompt_text": "すみません、こんなところまでお二人にお付き合いいただいて……",
+    "prompt_lang": "ja"
+  },
+  "surprised": {
+    "voice_id": "vo_adv_1237002_050",
+    "face": "surprised",
+    "duration": 5.39,
+    "wav_path": "surprised_vo_adv_1237002_050.wav",
+    "prompt_text": "えー、そんな個性的なキャラでてくる作品他にあったっけ？",
+    "prompt_lang": "ja"
+  }
+}

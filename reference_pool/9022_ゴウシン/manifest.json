@@ -1,0 +1,42 @@
+{
+  "normal": {
+    "voice_id": "vo_adv_2101011_089",
+    "face": "normal",
+    "duration": 5.78,
+    "wav_path": "normal_vo_adv_2101011_089.wav",
+    "prompt_text": "陪審員の【黄金の手】諸君！君たちの意見は！？",
+    "prompt_lang": "ja"
+  },
+  "joy": {
+    "voice_id": "vo_adv_2107002_044",
+    "face": "joy",
+    "duration": 5.41,
+    "wav_path": "joy_vo_adv_2107002_044.wav",
+    "prompt_text": "フン！誰だか知らんが、多少は的を射ているではないか？",
+    "prompt_lang": "ja"
+  },
+  "anger": {
+    "voice_id": "vo_adv_2102006_020",
+    "face": "anger",
+    "duration": 5.55,
+    "wav_path": "anger_vo_adv_2102006_020.wav",
+    "prompt_text": "……女商人。貴様に王宮への立ち入りを許可した覚えはないぞ？",
+    "prompt_lang": "ja"
+  },
+  "sad": {
+    "voice_id": "vo_adv_2105099_061",
+    "face": "sad",
+    "duration": 5.94,
+    "wav_path": "sad_vo_adv_2105099_061.wav",
+    "prompt_text": "こっ、これはこれは……！ご機嫌、麗しゅう……“救い手”さま……！",
+    "prompt_lang": "ja"
+  },
+  "surprised": {
+    "voice_id": "vo_adv_2107003_021",
+    "face": "surprised",
+    "duration": 5.69,
+    "wav_path": "surprised_vo_adv_2107003_021.wav",
+    "prompt_text": "……きっ……貴様はクレジッタ・キャッシュ……！？何故ここに！？",
+    "prompt_lang": "ja"
+  }
+}

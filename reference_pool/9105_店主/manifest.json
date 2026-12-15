@@ -1,0 +1,42 @@
+{
+  "normal": {
+    "voice_id": "vo_adv_1231004_021",
+    "face": "normal",
+    "duration": 5.64,
+    "wav_path": "normal_vo_adv_1231004_021.wav",
+    "prompt_text": "あれ、二人はもしかしてお客さんかな？よかったらお店にどうぞ。",
+    "prompt_lang": "ja"
+  },
+  "joy": {
+    "voice_id": "vo_adv_1392003_007",
+    "face": "joy",
+    "duration": 5.5,
+    "wav_path": "joy_vo_adv_1392003_007.wav",
+    "prompt_text": "へいらっしゃい。釣舟なら今から出せるよ！３名様だね！",
+    "prompt_lang": "ja"
+  },
+  "anger": {
+    "voice_id": "vo_adv_5126004_044",
+    "face": "anger",
+    "duration": 5.6,
+    "wav_path": "anger_vo_adv_5126004_044.wav",
+    "prompt_text": "どうせ魔法の力を使ってイカサマしたんだろ！？ネタはあがってんだこの野郎！！",
+    "prompt_lang": "ja"
+  },
+  "sad": {
+    "voice_id": "vo_adv_1231004_045",
+    "face": "sad",
+    "duration": 5.43,
+    "wav_path": "sad_vo_adv_1231004_045.wav",
+    "prompt_text": "それに、これは私がボランティアでやってることだからバイト代も出せないし……",
+    "prompt_lang": "ja"
+  },
+  "surprised": {
+    "voice_id": "vo_adv_1260001_034",
+    "face": "surprised",
+    "duration": 5.27,
+    "wav_path": "surprised_vo_adv_1260001_034.wav",
+    "prompt_text": "ほら、君って見るからに……箱入り娘の良い子ちゃんって感じだからさ？",
+    "prompt_lang": "ja"
+  }
+}

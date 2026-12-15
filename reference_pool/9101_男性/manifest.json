@@ -1,0 +1,42 @@
+{
+  "normal": {
+    "voice_id": "vo_adv_1806001_019",
+    "face": "normal",
+    "duration": 5.5,
+    "wav_path": "normal_vo_adv_1806001_019.wav",
+    "prompt_text": "オーナーが馬車馬のごとく走り回ってようやく再開の目途が立ってきたってワケです。",
+    "prompt_lang": "ja"
+  },
+  "joy": {
+    "voice_id": "vo_adv_1806001_034",
+    "face": "joy",
+    "duration": 5.41,
+    "wav_path": "joy_vo_adv_1806001_034.wav",
+    "prompt_text": "ありがとうございます！な～に、調教師様ならちょちょいのちょいですよ！",
+    "prompt_lang": "ja"
+  },
+  "anger": {
+    "voice_id": "vo_adv_5074000_027",
+    "face": "anger",
+    "duration": 5.36,
+    "wav_path": "anger_vo_adv_5074000_027.wav",
+    "prompt_text": "ギャングなんかと一緒にすんな！俺たちは仁義を重んじる侠客集団だ。",
+    "prompt_lang": "ja"
+  },
+  "sad": {
+    "voice_id": "vo_adv_1249002_113",
+    "face": "sad",
+    "duration": 5.64,
+    "wav_path": "sad_vo_adv_1249002_113.wav",
+    "prompt_text": "……ああ、もちろんだよ。どこにも行ったりなんかしない。",
+    "prompt_lang": "ja"
+  },
+  "surprised": {
+    "voice_id": "vo_adv_1138002_005",
+    "face": "surprised",
+    "duration": 5.6,
+    "wav_path": "surprised_vo_adv_1138002_005.wav",
+    "prompt_text": "初めまして。えっと、あなたが願いをかなえてくれるエンジェルさまでしょうか？",
+    "prompt_lang": "ja"
+  }
+}

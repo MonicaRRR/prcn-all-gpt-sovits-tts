@@ -1,0 +1,42 @@
+{
+  "normal": {
+    "voice_id": "vo_adv_5056003_127",
+    "face": "normal",
+    "duration": 5.27,
+    "wav_path": "normal_vo_adv_5056003_127.wav",
+    "prompt_text": "……『ライトニングショッカー』。遠隔で電気を流す魔道具だ。",
+    "prompt_lang": "ja"
+  },
+  "joy": {
+    "voice_id": "vo_adv_9006513_049",
+    "face": "joy",
+    "duration": 5.53,
+    "wav_path": "joy_vo_adv_9006513_049.wav",
+    "prompt_text": "おおお、決まったなァーーーっ！！トラァーーーーーイっ！！",
+    "prompt_lang": "ja"
+  },
+  "anger": {
+    "voice_id": "vo_adv_5056006_026",
+    "face": "anger",
+    "duration": 5.41,
+    "wav_path": "anger_vo_adv_5056006_026.wav",
+    "prompt_text": "……よし、ここだ。漁の準備を始めるぞ。",
+    "prompt_lang": "ja"
+  },
+  "sad": {
+    "voice_id": "vo_adv_5056006_109",
+    "face": "sad",
+    "duration": 5.27,
+    "wav_path": "sad_vo_adv_5056006_109.wav",
+    "prompt_text": "……坊、主……？……それに、嬢ちゃんたちも……",
+    "prompt_lang": "ja"
+  },
+  "surprised": {
+    "voice_id": "vo_adv_5082003_053",
+    "face": "surprised",
+    "duration": 6.32,
+    "wav_path": "surprised_vo_adv_5082003_053.wav",
+    "prompt_text": "な、なんだあ？波が凍って……坊主をキャッチしてやがる。",
+    "prompt_lang": "ja"
+  }
+}

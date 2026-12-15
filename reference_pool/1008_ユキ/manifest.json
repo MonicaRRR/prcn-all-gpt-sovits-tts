@@ -1,0 +1,42 @@
+{
+  "normal": {
+    "voice_id": "vo_adv_1008009_035",
+    "face": "normal",
+    "duration": 5.2,
+    "wav_path": "normal_vo_adv_1008009_035.wav",
+    "prompt_text": "うわあ！　本物の魔物が出た！もう、あっち行ってよ！",
+    "prompt_lang": "ja"
+  },
+  "joy": {
+    "voice_id": "vo_adv_1263003_005",
+    "face": "joy",
+    "duration": 5.46,
+    "wav_path": "joy_vo_adv_1263003_005.wav",
+    "prompt_text": "ボクは鏡を見るので忙しいからさ。じゃあ、よろしくね。",
+    "prompt_lang": "ja"
+  },
+  "anger": {
+    "voice_id": "vo_adv_1008012_014",
+    "face": "anger",
+    "duration": 5.46,
+    "wav_path": "anger_vo_adv_1008012_014.wav",
+    "prompt_text": "傷の大小の問題じゃないよ！　傷付いたこと自体が大問題なんだ！",
+    "prompt_lang": "ja"
+  },
+  "sad": {
+    "voice_id": "vo_adv_1263003_044",
+    "face": "sad",
+    "duration": 5.53,
+    "wav_path": "sad_vo_adv_1263003_044.wav",
+    "prompt_text": "そ、そんな！？どうにかならないのかい！？　天才なんだろう！？",
+    "prompt_lang": "ja"
+  },
+  "surprised": {
+    "voice_id": "vo_adv_1008009_004",
+    "face": "surprised",
+    "duration": 5.32,
+    "wav_path": "surprised_vo_adv_1008009_004.wav",
+    "prompt_text": "んもう、なんだい……って、それ、鏡じゃないか！",
+    "prompt_lang": "ja"
+  }
+}

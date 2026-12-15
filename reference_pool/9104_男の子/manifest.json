@@ -1,0 +1,42 @@
+{
+  "normal": {
+    "voice_id": "vo_adv_1336001_069",
+    "face": "normal",
+    "duration": 5.5,
+    "wav_path": "normal_vo_adv_1336001_069.wav",
+    "prompt_text": "うん、確かにこの場所なら……ランドソルを好きになってもらえるかも！",
+    "prompt_lang": "ja"
+  },
+  "joy": {
+    "voice_id": "vo_adv_1092002_010",
+    "face": "joy",
+    "duration": 5.76,
+    "wav_path": "joy_vo_adv_1092002_010.wav",
+    "prompt_text": "だったら、僕たちにも魔法を教えてよ！僕、魔法だったら勉強したーい！",
+    "prompt_lang": "ja"
+  },
+  "anger": {
+    "voice_id": "vo_adv_1393002_034",
+    "face": "anger",
+    "duration": 5.78,
+    "wav_path": "anger_vo_adv_1393002_034.wav",
+    "prompt_text": "お願いします！お兄ちゃんとお姉ちゃんが捕まってるんだ。助けてあげたい……",
+    "prompt_lang": "ja"
+  },
+  "sad": {
+    "voice_id": "vo_adv_1224001_048",
+    "face": "sad",
+    "duration": 5.48,
+    "wav_path": "sad_vo_adv_1224001_048.wav",
+    "prompt_text": "ふええーん……誰か助けてよぉー……！",
+    "prompt_lang": "ja"
+  },
+  "surprised": {
+    "voice_id": "vo_adv_1092002_084",
+    "face": "surprised",
+    "duration": 5.55,
+    "wav_path": "surprised_vo_adv_1092002_084.wav",
+    "prompt_text": "いめーじ……さっき見せてくれた魔法を思い出せばいいの？",
+    "prompt_lang": "ja"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "normal": {
+    "voice_id": "vo_adv_2201007_113",
+    "face": "normal",
+    "duration": 5.57,
+    "wav_path": "normal_vo_adv_2201007_113.wav",
+    "prompt_text": "んだよ、クロのツレか？そっちもパトロールお疲れさんっと。",
+    "prompt_lang": "ja"
+  },
+  "joy": {
+    "voice_id": "vo_adv_2201007_127",
+    "face": "joy",
+    "duration": 5.94,
+    "wav_path": "joy_vo_adv_2201007_127.wav",
+    "prompt_text": "へっ！なんだなんだお前さんたち。寄ってたかって褒め殺そうってかオイ。",
+    "prompt_lang": "ja"
+  },
+  "anger": {
+    "voice_id": "vo_adv_2202001_109",
+    "face": "anger",
+    "duration": 5.43,
+    "wav_path": "anger_vo_adv_2202001_109.wav",
+    "prompt_text": "おおおおっ！見さらせ、雄の底力ッ！！",
+    "prompt_lang": "ja"
+  },
+  "sad": {
+    "voice_id": "vo_adv_2205101_062",
+    "face": "sad",
+    "duration": 5.5,
+    "wav_path": "sad_vo_adv_2205101_062.wav",
+    "prompt_text": "騒がしい嬢ちゃんだな……限界つってたのに、全然元気じゃねぇか。",
+    "prompt_lang": "ja"
+  },
+  "surprised": {
+    "voice_id": "vo_adv_1278003_032",
+    "face": "surprised",
+    "duration": 5.48,
+    "wav_path": "surprised_vo_adv_1278003_032.wav",
+    "prompt_text": "おお、おおぉぉぉおおーーーーー！？……お？",
+    "prompt_lang": "ja"
+  }
+}

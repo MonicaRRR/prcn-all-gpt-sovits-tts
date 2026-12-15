@@ -1,0 +1,42 @@
+{
+  "anger_explode": {
+    "voice_id": "vo_adv_1053001_029",
+    "face": "anger",
+    "duration": 9.06,
+    "wav_path": "monika_anger_explode_vo_adv_1053001_029.wav",
+    "prompt_text": "う、うぐぐ……だから、私を子供扱いするなっ！",
+    "prompt_lang": "ja"
+  },
+  "restraint_gununu": {
+    "voice_id": "vo_adv_1053001_014",
+    "face": "anger",
+    "duration": 7.28,
+    "wav_path": "monika_restraint_gununu_vo_adv_1053001_014.wav",
+    "prompt_text": "ぐぬぬ……どうやら貴公は、私を怒らせたいようだな。",
+    "prompt_lang": "ja"
+  },
+  "cafe_service": {
+    "voice_id": "vo_adv_1252001_013",
+    "face": "joy",
+    "duration": 7.7,
+    "wav_path": "monika_cafe_service_vo_adv_1252001_013.wav",
+    "prompt_text": "お、いらっしゃい。其方の好きそうなキャンディを入荷しているから見ていってくれ。ビスケットやラムネもあるぞ。",
+    "prompt_lang": "ja"
+  },
+  "normal_officer": {
+    "voice_id": "vo_adv_3012002_063",
+    "face": "anger",
+    "duration": 4.85,
+    "wav_path": "monika_normal_officer_vo_adv_3012002_063.wav",
+    "prompt_text": "なっ、おい、勝手に勧誘するな。ギルドマスターは私だ。",
+    "prompt_lang": "ja"
+  },
+  "sweets_joy": {
+    "voice_id": "vo_adv_1053011_006",
+    "face": "joy",
+    "duration": 9.27,
+    "wav_path": "monika_sweets_joy_vo_adv_1053011_006.wav",
+    "prompt_text": "これは、チョコレート……！！んん～……口の中がとろけるようだ……♪",
+    "prompt_lang": "ja"
+  }
+}

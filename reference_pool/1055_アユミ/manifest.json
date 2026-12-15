@@ -1,0 +1,42 @@
+{
+  "normal": {
+    "voice_id": "vo_adv_1215001_009",
+    "face": "normal",
+    "duration": 5.97,
+    "wav_path": "normal_vo_adv_1215001_009.wav",
+    "prompt_text": "そ、それじゃあ……さっきの迷子の子は、私が捜してみますね！",
+    "prompt_lang": "ja"
+  },
+  "joy": {
+    "voice_id": "vo_adv_1055010_079",
+    "face": "joy",
+    "duration": 6.11,
+    "wav_path": "joy_vo_adv_1055010_079.wav",
+    "prompt_text": "騎士くん先輩、お、おはようございます！これから、バイトですよね？",
+    "prompt_lang": "ja"
+  },
+  "anger": {
+    "voice_id": "vo_adv_1215002_047",
+    "face": "anger",
+    "duration": 5.43,
+    "wav_path": "anger_vo_adv_1215002_047.wav",
+    "prompt_text": "わんちゃんが騎士くん先輩のほうに……よ、よし。今のうちに後ろから……",
+    "prompt_lang": "ja"
+  },
+  "sad": {
+    "voice_id": "vo_adv_1215002_044",
+    "face": "sad",
+    "duration": 6.06,
+    "wav_path": "sad_vo_adv_1215002_044.wav",
+    "prompt_text": "バババ、バレちゃいましたぁ～っ！？ど、どうしましょう、騎士くん先輩……このままじゃ……！",
+    "prompt_lang": "ja"
+  },
+  "surprised": {
+    "voice_id": "vo_adv_1215002_007",
+    "face": "surprised",
+    "duration": 5.78,
+    "wav_path": "surprised_vo_adv_1215002_007.wav",
+    "prompt_text": "そ、そんな……ちちち、違いますよ、おばあさん！先輩は助手なんかじゃ──",
+    "prompt_lang": "ja"
+  }
+}

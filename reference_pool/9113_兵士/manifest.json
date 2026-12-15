@@ -1,0 +1,10 @@
+{
+  "normal": {
+    "voice_id": "vo_adv_1066001_015",
+    "face": "normal",
+    "duration": 5.48,
+    "wav_path": "normal_vo_adv_1066001_015.wav",
+    "prompt_text": "こっちだ！　逃げ足の速い奴らめ……いったいどっちへいったんだ？",
+    "prompt_lang": "ja"
+  }
+}

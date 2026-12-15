@@ -1,0 +1,42 @@
+{
+  "normal": {
+    "voice_id": "vo_adv_1037003_020",
+    "face": "normal",
+    "duration": 5.5,
+    "wav_path": "normal_vo_adv_1037003_020.wav",
+    "prompt_text": "今日は親睦を深められただけで、ひとまず上首尾だったとしよう。",
+    "prompt_lang": "ja"
+  },
+  "joy": {
+    "voice_id": "vo_adv_1037006_018",
+    "face": "joy",
+    "duration": 5.57,
+    "wav_path": "joy_vo_adv_1037006_018.wav",
+    "prompt_text": "わかるよ。子供にはのびのびと、楽しく遊んだりしていてほしいよね。",
+    "prompt_lang": "ja"
+  },
+  "anger": {
+    "voice_id": "vo_adv_1037007_040",
+    "face": "anger",
+    "duration": 5.2,
+    "wav_path": "anger_vo_adv_1037007_040.wav",
+    "prompt_text": "問題があったら指導する、場合によっては剣を抜くことになる。",
+    "prompt_lang": "ja"
+  },
+  "sad": {
+    "voice_id": "vo_adv_1037003_004",
+    "face": "sad",
+    "duration": 5.55,
+    "wav_path": "sad_vo_adv_1037003_004.wav",
+    "prompt_text": "私はまだまだ新入りだし、目ぇつけられたくないから大人しくしてるしね。",
+    "prompt_lang": "ja"
+  },
+  "surprised": {
+    "voice_id": "vo_adv_1037007_022",
+    "face": "surprised",
+    "duration": 5.39,
+    "wav_path": "surprised_vo_adv_1037007_022.wav",
+    "prompt_text": "ここ、寝室なのかな。あんまり生活感はないけど。",
+    "prompt_lang": "ja"
+  }
+}

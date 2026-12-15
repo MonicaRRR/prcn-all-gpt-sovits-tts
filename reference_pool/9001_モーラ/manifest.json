@@ -1,0 +1,42 @@
+{
+  "normal": {
+    "voice_id": "vo_adv_5052001_112",
+    "face": "normal",
+    "duration": 5.85,
+    "wav_path": "normal_vo_adv_5052001_112.wav",
+    "prompt_text": "よーし！　それじゃあ、この街の魔法少女が揃ったところで、本題に入ろうか！",
+    "prompt_lang": "ja"
+  },
+  "joy": {
+    "voice_id": "vo_adv_1200002_009",
+    "face": "joy",
+    "duration": 5.55,
+    "wav_path": "joy_vo_adv_1200002_009.wav",
+    "prompt_text": "ふっふふ～ん♪ランドソルは今日も平和だなぁ♪",
+    "prompt_lang": "ja"
+  },
+  "anger": {
+    "voice_id": "vo_adv_5033004_124",
+    "face": "anger",
+    "duration": 5.43,
+    "wav_path": "anger_vo_adv_5033004_124.wav",
+    "prompt_text": "この気配……アンチビーストとは別の力が混ざって……？",
+    "prompt_lang": "ja"
+  },
+  "sad": {
+    "voice_id": "vo_adv_5052004_059",
+    "face": "sad",
+    "duration": 5.5,
+    "wav_path": "sad_vo_adv_5052004_059.wav",
+    "prompt_text": "ごめんよ、ボクにも分からないんだ。こんなことは今までなかったから……",
+    "prompt_lang": "ja"
+  },
+  "surprised": {
+    "voice_id": "vo_adv_5078004_049",
+    "face": "surprised",
+    "duration": 5.43,
+    "wav_path": "surprised_vo_adv_5078004_049.wav",
+    "prompt_text": "ひっ！？シズルちゃんの闇の力が……ふ、膨れ上がって……！？",
+    "prompt_lang": "ja"
+  }
+}

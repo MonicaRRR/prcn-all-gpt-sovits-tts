@@ -1,0 +1,42 @@
+{
+  "normal": {
+    "voice_id": "vo_adv_7002005_036",
+    "face": "normal",
+    "duration": 5.5,
+    "wav_path": "normal_vo_adv_7002005_036.wav",
+    "prompt_text": "その服、とっても素敵ですよねー♪すごくお似合いになると思いますよ。",
+    "prompt_lang": "ja"
+  },
+  "joy": {
+    "voice_id": "vo_adv_1029005_024",
+    "face": "joy",
+    "duration": 5.25,
+    "wav_path": "joy_vo_adv_1029005_024.wav",
+    "prompt_text": "こちらの帽子も、お似合いですよ。お連れの方も好きだと思いますよ～",
+    "prompt_lang": "ja"
+  },
+  "anger": {
+    "voice_id": "vo_adv_1086002_041",
+    "face": "anger",
+    "duration": 6.22,
+    "wav_path": "anger_vo_adv_1086002_041.wav",
+    "prompt_text": "ちゃんとお金を払って！君、どこの子？　お父さんお母さんは？",
+    "prompt_lang": "ja"
+  },
+  "sad": {
+    "voice_id": "vo_adv_1086002_053",
+    "face": "sad",
+    "duration": 5.9,
+    "wav_path": "sad_vo_adv_1086002_053.wav",
+    "prompt_text": "あ、うん……？毎度ありがとうございま～す……？",
+    "prompt_lang": "ja"
+  },
+  "surprised": {
+    "voice_id": "vo_adv_1147003_030",
+    "face": "surprised",
+    "duration": 5.78,
+    "wav_path": "surprised_vo_adv_1147003_030.wav",
+    "prompt_text": "そ、それはちょっと困りますよ。他のお客さんが引けなくなってしまいますから。",
+    "prompt_lang": "ja"
+  }
+}

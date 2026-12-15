@@ -1,0 +1,42 @@
+{
+  "normal": {
+    "voice_id": "vo_adv_1038012_097",
+    "face": "normal",
+    "duration": 5.9,
+    "wav_path": "normal_vo_adv_1038012_097.wav",
+    "prompt_text": "……あとは、この花次第ですね。見守ってあげましょうか。",
+    "prompt_lang": "ja"
+  },
+  "joy": {
+    "voice_id": "vo_adv_1038012_044",
+    "face": "joy",
+    "duration": 5.85,
+    "wav_path": "joy_vo_adv_1038012_044.wav",
+    "prompt_text": "わわっ……すごい！力持ちですね。",
+    "prompt_lang": "ja"
+  },
+  "anger": {
+    "voice_id": "vo_adv_1254003_005",
+    "face": "anger",
+    "duration": 5.46,
+    "wav_path": "anger_vo_adv_1254003_005.wav",
+    "prompt_text": "もちろん、そこに密猟団がいたら捕縛します。……今度こそ。",
+    "prompt_lang": "ja"
+  },
+  "sad": {
+    "voice_id": "vo_adv_1254003_011",
+    "face": "sad",
+    "duration": 5.39,
+    "wav_path": "sad_vo_adv_1254003_011.wav",
+    "prompt_text": "全部を回ることはできないから、ある程度範囲は絞らないと……",
+    "prompt_lang": "ja"
+  },
+  "surprised": {
+    "voice_id": "vo_adv_1254003_096",
+    "face": "surprised",
+    "duration": 5.55,
+    "wav_path": "surprised_vo_adv_1254003_096.wav",
+    "prompt_text": "魔物たちが帰っていきます。どうしてジズを攻撃したんでしょう。",
+    "prompt_lang": "ja"
+  }
+}

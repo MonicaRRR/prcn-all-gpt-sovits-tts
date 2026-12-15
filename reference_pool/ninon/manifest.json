@@ -1,0 +1,34 @@
+{
+  "denchu_panic": {
+    "voice_id": "vo_adv_1030007_004",
+    "face": "sad",
+    "duration": 5.43,
+    "wav_path": "ninon_denchu_panic_vo_adv_1030007_004.wav",
+    "prompt_text": "それで結局逃げることになったのは申し訳ないデスが……",
+    "prompt_lang": "ja"
+  },
+  "spicy_bitter_panic": {
+    "voice_id": "vo_adv_5076003_047",
+    "face": "surprised",
+    "duration": 6.03,
+    "wav_path": "ninon_spicy_bitter_panic_vo_adv_5076003_047.wav",
+    "prompt_text": "現実界が大変なことになりそうだというのに、なんだかうれしそうデスね……？",
+    "prompt_lang": "ja"
+  },
+  "joy_desu": {
+    "voice_id": "vo_adv_5015006_026",
+    "face": "surprised",
+    "duration": 5.99,
+    "wav_path": "ninon_joy_desu_vo_adv_5015006_026.wav",
+    "prompt_text": "……そ、その情報も、もちろんおりこみずみデース！！",
+    "prompt_lang": "ja"
+  },
+  "normal_bushido": {
+    "voice_id": "vo_adv_5076002_077",
+    "face": "surprised",
+    "duration": 5.99,
+    "wav_path": "ninon_normal_bushido_vo_adv_5076002_077.wav",
+    "prompt_text": "オオー！、立ち止まったデス！そのまま大人しくしててクダサイよ～？",
+    "prompt_lang": "ja"
+  }
+}

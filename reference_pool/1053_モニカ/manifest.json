@@ -1,0 +1,42 @@
+{
+  "normal": {
+    "voice_id": "vo_adv_1252001_028",
+    "face": "normal",
+    "duration": 5.39,
+    "wav_path": "normal_vo_adv_1252001_028.wav",
+    "prompt_text": "そう！　……訓練だ！私は、空腹に耐える訓練をしていたのだ！",
+    "prompt_lang": "ja"
+  },
+  "joy": {
+    "voice_id": "vo_adv_1252001_087",
+    "face": "joy",
+    "duration": 5.46,
+    "wav_path": "joy_vo_adv_1252001_087.wav",
+    "prompt_text": "アイスコーヒー、お待たせした！おまけでこのチョコレートもサービスしよう！",
+    "prompt_lang": "ja"
+  },
+  "anger": {
+    "voice_id": "vo_adv_1142002_044",
+    "face": "anger",
+    "duration": 5.22,
+    "wav_path": "anger_vo_adv_1142002_044.wav",
+    "prompt_text": "ゆくぞ、ラブリーダッシュ！はあぁあああ！",
+    "prompt_lang": "ja"
+  },
+  "sad": {
+    "voice_id": "vo_adv_1252002_000",
+    "face": "sad",
+    "duration": 5.76,
+    "wav_path": "sad_vo_adv_1252002_000.wav",
+    "prompt_text": "うー……むむむ……",
+    "prompt_lang": "ja"
+  },
+  "surprised": {
+    "voice_id": "vo_adv_1252002_021",
+    "face": "surprised",
+    "duration": 5.41,
+    "wav_path": "surprised_vo_adv_1252002_021.wav",
+    "prompt_text": "……やはり間違いない。あのお客さんが例の……",
+    "prompt_lang": "ja"
+  }
+}
