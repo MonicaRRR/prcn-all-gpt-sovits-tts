@@ -16,6 +16,111 @@
       "size_mb": 230.7
     },
     {
+      "slug": "1001_ヒヨリ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1001.zip",
+      "gpt_file": "1001_ヒヨリ-e12.ckpt",
+      "sovits_file": "1001_ヒヨリ_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "1002_ユイ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1002.zip",
+      "gpt_file": "1002_ユイ-e12.ckpt",
+      "sovits_file": "1002_ユイ_e8_s136.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1003_レイ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1003.zip",
+      "gpt_file": "1003_レイ-e12.ckpt",
+      "sovits_file": "1003_レイ_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1004_ミソギ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1004.zip",
+      "gpt_file": "1004_ミソギ-e12.ckpt",
+      "sovits_file": "1004_ミソギ_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1005_マツリ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1005.zip",
+      "gpt_file": "1005_マツリ-e12.ckpt",
+      "sovits_file": "1005_マツリ_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1006_アカリ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1006.zip",
+      "gpt_file": "1006_アカリ-e12.ckpt",
+      "sovits_file": "1006_アカリ_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1007_ミヤコ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1007.zip",
+      "gpt_file": "1007_ミヤコ-e12.ckpt",
+      "sovits_file": "1007_ミヤコ_e8_s136.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
       "slug": "1008_ユキ",
       "release_tag": "weights-v1",
       "asset_name": "prcn_1008.zip",
@@ -31,11 +136,370 @@
       "size_mb": 230.8
     },
     {
+      "slug": "1009_アンナ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1009.zip",
+      "gpt_file": "1009_アンナ-e12.ckpt",
+      "sovits_file": "1009_アンナ_e8_s96.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "1010_マホ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1010.zip",
+      "gpt_file": "1010_マホ-e12.ckpt",
+      "sovits_file": "1010_マホ_e8_s136.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "1011_リノ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1011.zip",
+      "gpt_file": "1011_リノ-e12.ckpt",
+      "sovits_file": "1011_リノ_e8_s136.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1012_ハツネ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1012.zip",
+      "gpt_file": "1012_ハツネ-e12.ckpt",
+      "sovits_file": "1012_ハツネ_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "1013_ナナカ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1013.zip",
+      "gpt_file": "1013_ナナカ-e12.ckpt",
+      "sovits_file": "1013_ナナカ_e8_s128.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
       "slug": "1014_カスミ",
       "release_tag": "weights-v1",
       "asset_name": "prcn_1014.zip",
       "gpt_file": "1014_カスミ-e12.ckpt",
       "sovits_file": "1014_カスミ_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1015_ミサト",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1015.zip",
+      "gpt_file": "1015_ミサト-e12.ckpt",
+      "sovits_file": "1015_ミサト_e8_s80.pth",
+      "emotions": [
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.5
+    },
+    {
+      "slug": "1016_スズナ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1016.zip",
+      "gpt_file": "1016_スズナ-e12.ckpt",
+      "sovits_file": "1016_スズナ_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1017_カオリ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1017.zip",
+      "gpt_file": "1017_カオリ-e12.ckpt",
+      "sovits_file": "1017_カオリ_e8_s120.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1018_イオ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1018.zip",
+      "gpt_file": "1018_イオ-e12.ckpt",
+      "sovits_file": "1018_イオ_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1020_ミミ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1020.zip",
+      "gpt_file": "1020_ミミ-e12.ckpt",
+      "sovits_file": "1020_ミミ_e8_s136.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1021_クルミ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1021.zip",
+      "gpt_file": "1021_クルミ-e12.ckpt",
+      "sovits_file": "1021_クルミ_e8_s120.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1022_ヨリ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1022.zip",
+      "gpt_file": "1022_ヨリ-e12.ckpt",
+      "sovits_file": "1022_ヨリ_e8_s80.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "1023_アヤネ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1023.zip",
+      "gpt_file": "1023_アヤネ-e12.ckpt",
+      "sovits_file": "1023_アヤネ_e8_s104.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1025_スズメ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1025.zip",
+      "gpt_file": "1025_スズメ-e12.ckpt",
+      "sovits_file": "1025_スズメ_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1026_リン",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1026.zip",
+      "gpt_file": "1026_リン-e12.ckpt",
+      "sovits_file": "1026_リン_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1027_エリコ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1027.zip",
+      "gpt_file": "1027_エリコ-e12.ckpt",
+      "sovits_file": "1027_エリコ_e8_s120.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1028_サレン",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1028.zip",
+      "gpt_file": "1028_サレン-e12.ckpt",
+      "sovits_file": "1028_サレン_e8_s96.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1029_ノゾミ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1029.zip",
+      "gpt_file": "1029_ノゾミ-e12.ckpt",
+      "sovits_file": "1029_ノゾミ_e8_s128.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1030_ニノン",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1030.zip",
+      "gpt_file": "1030_ニノン-e12.ckpt",
+      "sovits_file": "1030_ニノン_e8_s136.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1031_シノブ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1031.zip",
+      "gpt_file": "1031_シノブ-e12.ckpt",
+      "sovits_file": "1031_シノブ_e8_s104.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1032_アキノ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1032.zip",
+      "gpt_file": "1032_アキノ-e12.ckpt",
+      "sovits_file": "1032_アキノ_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1033_マヒル",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1033.zip",
+      "gpt_file": "1033_マヒル-e12.ckpt",
+      "sovits_file": "1033_マヒル_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1034_ユカリ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1034.zip",
+      "gpt_file": "1034_ユカリ-e12.ckpt",
+      "sovits_file": "1034_ユカリ_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1036_キョウカ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1036.zip",
+      "gpt_file": "1036_キョウカ-e12.ckpt",
+      "sovits_file": "1036_キョウカ_e8_s144.pth",
       "emotions": [
         "anger",
         "joy",
@@ -76,11 +540,86 @@
       "size_mb": 230.9
     },
     {
+      "slug": "1040_アオイ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1040.zip",
+      "gpt_file": "1040_アオイ-e12.ckpt",
+      "sovits_file": "1040_アオイ_e8_s160.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1042_チカ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1042.zip",
+      "gpt_file": "1042_チカ-e12.ckpt",
+      "sovits_file": "1042_チカ_e8_s104.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1043_マコト",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1043.zip",
+      "gpt_file": "1043_マコト-e12.ckpt",
+      "sovits_file": "1043_マコト_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1044_イリヤ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1044.zip",
+      "gpt_file": "1044_イリヤ-e12.ckpt",
+      "sovits_file": "1044_イリヤ_e8_s96.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
       "slug": "1045_クウカ",
       "release_tag": "weights-v1",
       "asset_name": "prcn_1045.zip",
       "gpt_file": "1045_クウカ-e12.ckpt",
       "sovits_file": "1045_クウカ_e8_s120.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1046_タマキ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1046.zip",
+      "gpt_file": "1046_タマキ-e12.ckpt",
+      "sovits_file": "1046_タマキ_e8_s144.pth",
       "emotions": [
         "anger",
         "joy",
@@ -106,11 +645,100 @@
       "size_mb": 230.7
     },
     {
+      "slug": "1048_ミフユ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1048.zip",
+      "gpt_file": "1048_ミフユ-e12.ckpt",
+      "sovits_file": "1048_ミフユ_e8_s120.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1049_シズル",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1049.zip",
+      "gpt_file": "1049_シズル-e12.ckpt",
+      "sovits_file": "1049_シズル_e8_s136.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1050_ミサキ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1050.zip",
+      "gpt_file": "1050_ミサキ-e12.ckpt",
+      "sovits_file": "1050_ミサキ_e8_s112.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1051_ミツキ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1051.zip",
+      "gpt_file": "1051_ミツキ-e12.ckpt",
+      "sovits_file": "1051_ミツキ_e8_s96.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1052_リマ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1052.zip",
+      "gpt_file": "1052_リマ-e12.ckpt",
+      "sovits_file": "1052_リマ_e8_s144.pth",
+      "emotions": [
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.5
+    },
+    {
       "slug": "1053_モニカ",
       "release_tag": "weights-v1",
       "asset_name": "prcn_1053.zip",
       "gpt_file": "1053_モニカ-e12.ckpt",
       "sovits_file": "1053_モニカ_e8_s120.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1054_ツムギ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1054.zip",
+      "gpt_file": "1054_ツムギ-e12.ckpt",
+      "sovits_file": "1054_ツムギ_e8_s136.pth",
       "emotions": [
         "anger",
         "joy",
@@ -136,11 +764,1218 @@
       "size_mb": 231.0
     },
     {
+      "slug": "1056_ルカ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1056.zip",
+      "gpt_file": "1056_ルカ-e12.ckpt",
+      "sovits_file": "1056_ルカ_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1057_ジータ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1057.zip",
+      "gpt_file": "1057_ジータ-e12.ckpt",
+      "sovits_file": "1057_ジータ_e8_s136.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1058_ペコリーヌ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1058.zip",
+      "gpt_file": "1058_ペコリーヌ-e12.ckpt",
+      "sovits_file": "1058_ペコリーヌ_e8_s120.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1059_コッコロ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1059.zip",
+      "gpt_file": "1059_コッコロ-e12.ckpt",
+      "sovits_file": "1059_コッコロ_e8_s112.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1060_キャル",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1060.zip",
+      "gpt_file": "1060_キャル-e12.ckpt",
+      "sovits_file": "1060_キャル_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "1061_ムイミ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1061.zip",
+      "gpt_file": "1061_ムイミ-e12.ckpt",
+      "sovits_file": "1061_ムイミ_e8_s136.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1063_アリサ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1063.zip",
+      "gpt_file": "1063_アリサ-e12.ckpt",
+      "sovits_file": "1063_アリサ_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "1064_シェフィ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1064.zip",
+      "gpt_file": "1064_シェフィ-e12.ckpt",
+      "sovits_file": "1064_シェフィ_e8_s96.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 231.0
+    },
+    {
+      "slug": "1065_カヤ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1065.zip",
+      "gpt_file": "1065_カヤ-e12.ckpt",
+      "sovits_file": "1065_カヤ_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "1066_イノリ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1066.zip",
+      "gpt_file": "1066_イノリ-e12.ckpt",
+      "sovits_file": "1066_イノリ_e8_s96.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "1067_ホマレ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1067.zip",
+      "gpt_file": "1067_ホマレ-e12.ckpt",
+      "sovits_file": "1067_ホマレ_e8_s104.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1068_ラビリスタ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1068.zip",
+      "gpt_file": "1068_ラビリスタ-e12.ckpt",
+      "sovits_file": "1068_ラビリスタ_e8_s104.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "1069_カイザーインサイト",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1069.zip",
+      "gpt_file": "1069_カイザーインサイト-e12.ckpt",
+      "sovits_file": "1069_カイザーインサイト_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "1070_ネネカ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1070.zip",
+      "gpt_file": "1070_ネネカ-e12.ckpt",
+      "sovits_file": "1070_ネネカ_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "1071_クリスティーナ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1071.zip",
+      "gpt_file": "1071_クリスティーナ-e12.ckpt",
+      "sovits_file": "1071_クリスティーナ_e8_s88.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1092_アン",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1092.zip",
+      "gpt_file": "1092_アン-e12.ckpt",
+      "sovits_file": "1092_アン_e8_s136.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1093_ルゥ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1093.zip",
+      "gpt_file": "1093_ルゥ-e12.ckpt",
+      "sovits_file": "1093_ルゥ_e8_s96.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1094_グレア",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1094.zip",
+      "gpt_file": "1094_グレア-e12.ckpt",
+      "sovits_file": "1094_グレア_e8_s128.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1097_レム",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1097.zip",
+      "gpt_file": "1097_レム-e12.ckpt",
+      "sovits_file": "1097_レム_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1098_ラム",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1098.zip",
+      "gpt_file": "1098_ラム-e12.ckpt",
+      "sovits_file": "1098_ラム_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "1099_エミリア",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1099.zip",
+      "gpt_file": "1099_エミリア-e12.ckpt",
+      "sovits_file": "1099_エミリア_e8_s120.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1108_クロエ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1108.zip",
+      "gpt_file": "1108_クロエ-e12.ckpt",
+      "sovits_file": "1108_クロエ_e8_s128.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1109_チエル",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1109.zip",
+      "gpt_file": "1109_チエル-e12.ckpt",
+      "sovits_file": "1109_チエル_e8_s104.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1110_ユニ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1110.zip",
+      "gpt_file": "1110_ユニ-e12.ckpt",
+      "sovits_file": "1110_ユニ_e8_s128.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1114_ルナ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1114.zip",
+      "gpt_file": "1114_ルナ-e12.ckpt",
+      "sovits_file": "1114_ルナ_e8_s96.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "1124_ウヅキ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1124.zip",
+      "gpt_file": "1124_ウヅキ-e12.ckpt",
+      "sovits_file": "1124_ウヅキ_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1126_ミオ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1126.zip",
+      "gpt_file": "1126_ミオ-e12.ckpt",
+      "sovits_file": "1126_ミオ_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1180_クレジッタ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1180.zip",
+      "gpt_file": "1180_クレジッタ-e12.ckpt",
+      "sovits_file": "1180_クレジッタ_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1181_ランファ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1181.zip",
+      "gpt_file": "1181_ランファ-e12.ckpt",
+      "sovits_file": "1181_ランファ_e8_s104.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "1182_ミソラ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1182.zip",
+      "gpt_file": "1182_ミソラ-e12.ckpt",
+      "sovits_file": "1182_ミソラ_e8_s128.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "1185_カリン",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1185.zip",
+      "gpt_file": "1185_カリン-e12.ckpt",
+      "sovits_file": "1185_カリン_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1186_ネビア",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1186.zip",
+      "gpt_file": "1186_ネビア-e12.ckpt",
+      "sovits_file": "1186_ネビア_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1223_ヴァンピィ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1223.zip",
+      "gpt_file": "1223_ヴァンピィ-e12.ckpt",
+      "sovits_file": "1223_ヴァンピィ_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1230_アメス",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1230.zip",
+      "gpt_file": "1230_アメス-e12.ckpt",
+      "sovits_file": "1230_アメス_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1233_ネア",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1233.zip",
+      "gpt_file": "1233_ネア-e12.ckpt",
+      "sovits_file": "1233_ネア_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1256_ビカラ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1256.zip",
+      "gpt_file": "1256_ビカラ-e12.ckpt",
+      "sovits_file": "1256_ビカラ_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1258_リリ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1258.zip",
+      "gpt_file": "1258_リリ-e12.ckpt",
+      "sovits_file": "1258_リリ_e8_s136.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1260_クリア",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1260.zip",
+      "gpt_file": "1260_クリア-e12.ckpt",
+      "sovits_file": "1260_クリア_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1261_プレシア",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1261.zip",
+      "gpt_file": "1261_プレシア-e12.ckpt",
+      "sovits_file": "1261_プレシア_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "1264_クローチェ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1264.zip",
+      "gpt_file": "1264_クローチェ-e12.ckpt",
+      "sovits_file": "1264_クローチェ_e8_s144.pth",
+      "emotions": [
+        "joy",
+        "normal",
+        "surprised"
+      ],
+      "size_mb": 230.2
+    },
+    {
+      "slug": "1265_ライラエル",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1265.zip",
+      "gpt_file": "1265_ライラエル-e12.ckpt",
+      "sovits_file": "1265_ライラエル_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1277_リンド",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1277.zip",
+      "gpt_file": "1277_リンド-e12.ckpt",
+      "sovits_file": "1277_リンド_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1278_ヴルム",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1278.zip",
+      "gpt_file": "1278_ヴルム-e12.ckpt",
+      "sovits_file": "1278_ヴルム_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1290_エリス",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1290.zip",
+      "gpt_file": "1290_エリス-e12.ckpt",
+      "sovits_file": "1290_エリス_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1296_アネモネ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1296.zip",
+      "gpt_file": "1296_アネモネ-e12.ckpt",
+      "sovits_file": "1296_アネモネ_e8_s136.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 231.0
+    },
+    {
+      "slug": "1297_ネフィ＝ネラ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1297.zip",
+      "gpt_file": "1297_ネフィ＝ネラ-e12.ckpt",
+      "sovits_file": "1297_ネフィ＝ネラ_e8_s96.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1300_ヤマト",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1300.zip",
+      "gpt_file": "1300_ヤマト-e12.ckpt",
+      "sovits_file": "1300_ヤマト_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1301_ワカナ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1301.zip",
+      "gpt_file": "1301_ワカナ-e12.ckpt",
+      "sovits_file": "1301_ワカナ_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1302_フブキ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1302.zip",
+      "gpt_file": "1302_フブキ-e12.ckpt",
+      "sovits_file": "1302_フブキ_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1309_クルル",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1309.zip",
+      "gpt_file": "1309_クルル-e12.ckpt",
+      "sovits_file": "1309_クルル_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "1320_エキドナ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1320.zip",
+      "gpt_file": "1320_エキドナ-e12.ckpt",
+      "sovits_file": "1320_エキドナ_e8_s152.pth",
+      "emotions": [
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.5
+    },
+    {
+      "slug": "1323_ルイズマリー",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1323.zip",
+      "gpt_file": "1323_ルイズマリー-e12.ckpt",
+      "sovits_file": "1323_ルイズマリー_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1324_イロハ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1324.zip",
+      "gpt_file": "1324_イロハ-e12.ckpt",
+      "sovits_file": "1324_イロハ_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1325_ソノ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1325.zip",
+      "gpt_file": "1325_ソノ-e12.ckpt",
+      "sovits_file": "1325_ソノ_e8_s136.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "1330_グレイス",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1330.zip",
+      "gpt_file": "1330_グレイス-e12.ckpt",
+      "sovits_file": "1330_グレイス_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "1331_ヴァイオレット",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1331.zip",
+      "gpt_file": "1331_ヴァイオレット-e12.ckpt",
+      "sovits_file": "1331_ヴァイオレット_e8_s128.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "1336_メドゥーサ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1336.zip",
+      "gpt_file": "1336_メドゥーサ-e12.ckpt",
+      "sovits_file": "1336_メドゥーサ_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1340_フィオ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1340.zip",
+      "gpt_file": "1340_フィオ-e12.ckpt",
+      "sovits_file": "1340_フィオ_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1347_ホウオウ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1347.zip",
+      "gpt_file": "1347_ホウオウ-e12.ckpt",
+      "sovits_file": "1347_ホウオウ_e8_s136.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1349_カノン",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1349.zip",
+      "gpt_file": "1349_カノン-e12.ckpt",
+      "sovits_file": "1349_カノン_e8_s96.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "1355_アイラ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1355.zip",
+      "gpt_file": "1355_アイラ-e12.ckpt",
+      "sovits_file": "1355_アイラ_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1356_シナツ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1356.zip",
+      "gpt_file": "1356_シナツ-e12.ckpt",
+      "sovits_file": "1356_シナツ_e8_s120.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1358_ユキノ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1358.zip",
+      "gpt_file": "1358_ユキノ-e12.ckpt",
+      "sovits_file": "1358_ユキノ_e8_s104.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 231.0
+    },
+    {
+      "slug": "1359_サツキ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1359.zip",
+      "gpt_file": "1359_サツキ-e12.ckpt",
+      "sovits_file": "1359_サツキ_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1360_アラクネ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1360.zip",
+      "gpt_file": "1360_アラクネ-e12.ckpt",
+      "sovits_file": "1360_アラクネ_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1361_サクラ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1361.zip",
+      "gpt_file": "1361_サクラ-e12.ckpt",
+      "sovits_file": "1361_サクラ_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "1362_ナーナ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1362.zip",
+      "gpt_file": "1362_ナーナ-e12.ckpt",
+      "sovits_file": "1362_ナーナ_e8_s136.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "1369_ルルィ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1369.zip",
+      "gpt_file": "1369_ルルィ-e12.ckpt",
+      "sovits_file": "1369_ルルィ_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "1392_ミホ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1392.zip",
+      "gpt_file": "1392_ミホ-e12.ckpt",
+      "sovits_file": "1392_ミホ_e8_s152.pth",
+      "emotions": [
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.5
+    },
+    {
+      "slug": "1394_エリカ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_1394.zip",
+      "gpt_file": "1394_エリカ-e12.ckpt",
+      "sovits_file": "1394_エリカ_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 231.0
+    },
+    {
       "slug": "9001_モーラ",
       "release_tag": "weights-v1",
       "asset_name": "prcn_9001.zip",
       "gpt_file": "9001_モーラ-e12.ckpt",
       "sovits_file": "9001_モーラ_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "9002_フレイヤ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9002.zip",
+      "gpt_file": "9002_フレイヤ-e12.ckpt",
+      "sovits_file": "9002_フレイヤ_e8_s128.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "9003_カリザ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9003.zip",
+      "gpt_file": "9003_カリザ-e12.ckpt",
+      "sovits_file": "9003_カリザ_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "9004_オクトー",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9004.zip",
+      "gpt_file": "9004_オクトー-e12.ckpt",
+      "sovits_file": "9004_オクトー_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "9005_ティア",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9005.zip",
+      "gpt_file": "9005_ティア-e12.ckpt",
+      "sovits_file": "9005_ティア_e8_s136.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "9006_ぷうきち",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9006.zip",
+      "gpt_file": "9006_ぷうきち-e12.ckpt",
+      "sovits_file": "9006_ぷうきち_e8_s136.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 231.1
+    },
+    {
+      "slug": "9007_リーザ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9007.zip",
+      "gpt_file": "9007_リーザ-e12.ckpt",
+      "sovits_file": "9007_リーザ_e8_s136.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "9008_ドクロ親父",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9008.zip",
+      "gpt_file": "9008_ドクロ親父-e12.ckpt",
+      "sovits_file": "9008_ドクロ親父_e8_s152.pth",
+      "emotions": [
+        "normal"
+      ],
+      "size_mb": 229.5
+    },
+    {
+      "slug": "9009_ミロク",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9009.zip",
+      "gpt_file": "9009_ミロク-e12.ckpt",
+      "sovits_file": "9009_ミロク_e8_s128.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 231.1
+    },
+    {
+      "slug": "9010_ゼーン",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9010.zip",
+      "gpt_file": "9010_ゼーン-e12.ckpt",
+      "sovits_file": "9010_ゼーン_e8_s128.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "9011_アゾールド",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9011.zip",
+      "gpt_file": "9011_アゾールド-e12.ckpt",
+      "sovits_file": "9011_アゾールド_e8_s136.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "9012_ノウェム",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9012.zip",
+      "gpt_file": "9012_ノウェム-e12.ckpt",
+      "sovits_file": "9012_ノウェム_e8_s136.pth",
       "emotions": [
         "anger",
         "joy",
@@ -166,6 +2001,51 @@
       "size_mb": 230.9
     },
     {
+      "slug": "9014_ヤトガミ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9014.zip",
+      "gpt_file": "9014_ヤトガミ-e12.ckpt",
+      "sovits_file": "9014_ヤトガミ_e8_s112.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 231.0
+    },
+    {
+      "slug": "9015_ミーア",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9015.zip",
+      "gpt_file": "9015_ミーア-e12.ckpt",
+      "sovits_file": "9015_ミーア_e8_s128.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "9016_幻境竜后",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9016.zip",
+      "gpt_file": "9016_幻境竜后-e12.ckpt",
+      "sovits_file": "9016_幻境竜后_e8_s96.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 231.0
+    },
+    {
       "slug": "9017_カズマサ",
       "release_tag": "weights-v1",
       "asset_name": "prcn_9017.zip",
@@ -181,11 +2061,189 @@
       "size_mb": 230.9
     },
     {
+      "slug": "9018_マリア",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9018.zip",
+      "gpt_file": "9018_マリア-e12.ckpt",
+      "sovits_file": "9018_マリア_e8_s128.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "9019_グルーヌイ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9019.zip",
+      "gpt_file": "9019_グルーヌイ-e12.ckpt",
+      "sovits_file": "9019_グルーヌイ_e8_s128.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "9020_アルシャト",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9020.zip",
+      "gpt_file": "9020_アルシャト-e12.ckpt",
+      "sovits_file": "9020_アルシャト_e8_s88.pth",
+      "emotions": [
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.5
+    },
+    {
+      "slug": "9021_ロランド",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9021.zip",
+      "gpt_file": "9021_ロランド-e12.ckpt",
+      "sovits_file": "9021_ロランド_e8_s112.pth",
+      "emotions": [
+        "anger",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.6
+    },
+    {
       "slug": "9022_ゴウシン",
       "release_tag": "weights-v1",
       "asset_name": "prcn_9022.zip",
       "gpt_file": "9022_ゴウシン-e12.ckpt",
       "sovits_file": "9022_ゴウシン_e8_s96.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "9023_ポポじいさん",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9023.zip",
+      "gpt_file": "9023_ポポじいさん-e12.ckpt",
+      "sovits_file": "9023_ポポじいさん_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "9024_ミネルヴァ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9024.zip",
+      "gpt_file": "9024_ミネルヴァ-e12.ckpt",
+      "sovits_file": "9024_ミネルヴァ_e8_s128.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "9025_ラフィ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9025.zip",
+      "gpt_file": "9025_ラフィ-e12.ckpt",
+      "sovits_file": "9025_ラフィ_e8_s144.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "9026_メリッサ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9026.zip",
+      "gpt_file": "9026_メリッサ-e12.ckpt",
+      "sovits_file": "9026_メリッサ_e8_s136.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "9027_ジャック",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9027.zip",
+      "gpt_file": "9027_ジャック-e12.ckpt",
+      "sovits_file": "9027_ジャック_e8_s80.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "9028_マサキ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9028.zip",
+      "gpt_file": "9028_マサキ-e12.ckpt",
+      "sovits_file": "9028_マサキ_e8_s120.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "9029_スバル",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9029.zip",
+      "gpt_file": "9029_スバル-e12.ckpt",
+      "sovits_file": "9029_スバル_e8_s152.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "9030_カガミ",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9030.zip",
+      "gpt_file": "9030_カガミ-e12.ckpt",
+      "sovits_file": "9030_カガミ_e8_s144.pth",
       "emotions": [
         "anger",
         "joy",
@@ -276,6 +2334,96 @@
       "asset_name": "prcn_9106.zip",
       "gpt_file": "9106_店員-e12.ckpt",
       "sovits_file": "9106_店員_e8_s80.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "9107_店長",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9107.zip",
+      "gpt_file": "9107_店長-e12.ckpt",
+      "sovits_file": "9107_店長_e8_s128.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "9108_少年",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9108.zip",
+      "gpt_file": "9108_少年-e12.ckpt",
+      "sovits_file": "9108_少年_e8_s120.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "9109_少女",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9109.zip",
+      "gpt_file": "9109_少女-e12.ckpt",
+      "sovits_file": "9109_少女_e8_s88.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "9110_貴族",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9110.zip",
+      "gpt_file": "9110_貴族-e12.ckpt",
+      "sovits_file": "9110_貴族_e8_s128.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.8
+    },
+    {
+      "slug": "9111_老人",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9111.zip",
+      "gpt_file": "9111_老人-e12.ckpt",
+      "sovits_file": "9111_老人_e8_s104.pth",
+      "emotions": [
+        "anger",
+        "joy",
+        "normal",
+        "sad",
+        "surprised"
+      ],
+      "size_mb": 230.9
+    },
+    {
+      "slug": "9112_おばあさん",
+      "release_tag": "weights-v1",
+      "asset_name": "prcn_9112.zip",
+      "gpt_file": "9112_おばあさん-e12.ckpt",
+      "sovits_file": "9112_おばあさん_e8_s144.pth",
       "emotions": [
         "anger",
         "joy",
